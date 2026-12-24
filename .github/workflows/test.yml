@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2026 Seiya Fukushima
+# SPDX-License-Identifier: MIT
+
+name: test
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container: ros:jazzy
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ros2_ws/src/sector_delta
+      - name: install pytest
+        run: apt-get update && apt-get install -y python3-pytest
+      - name: build and test
+        run: bash -xv ./ros2_ws/src/sector_delta/test/test.bash $GITHUB_WORKSPACE
