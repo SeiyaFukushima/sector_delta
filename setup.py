@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+             'sector_delta = sector_delta.sector_delta_node:main',
         ],
     },
 )
