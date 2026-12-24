@@ -35,6 +35,7 @@ class SectorDeltaNode(Node):
 
         if delta is not None:
             self._pub_delta.publish(Float64(data=delta))
+            self.get_logger().info(f'delta: {delta:+.3f} s')
         best = self._calc.theoretical_best
         if best is not None:
             self._pub_best.publish(Float64(data=best))

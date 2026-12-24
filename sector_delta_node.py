@@ -38,7 +38,8 @@ class SectorDeltaNode(Node):
         best = self._calc.theoretical_best
         if best is not None:
             self._pub_best.publish(Float64(data=best))
-
+            self.get_logger().info(f'delta: {delta:+.3f} s')
+            
     def _on_reset(self, request, response):
         self._calc.reset()
         self.get_logger().info('Reset sector bests')
