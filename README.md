@@ -2,7 +2,7 @@
 
 ![test](https://github.com/<ユーザー名>/sector_delta/actions/workflows/test.yml/badge.svg)
 
-レーシングゲームなどのセクター通過を受け取り、「今周がセクターごとのベストタイムの合計(理論ベスト)に対して何秒遅れているか」をリアルタイムで配信する ROS 2 パッケージです。ゲームやデバイスがなくても、トピックを送るだけで動かせます。
+PCで動くレーシングシミュレータなどのセクター通過を受け取り、「今周がセクターごとのベストタイムの合計(理論的なベストタイム)に対して何秒遅れているか」をリアルタイムで配信する ROS 2 パッケージです。ゲームやデバイスがなくても、トピックを送るだけで動かせます。
 
 ## 動作環境
 
@@ -17,7 +17,7 @@
 ```
 $ mkdir -p ~/ros2_ws/src
 $ cd ~/ros2_ws/src
-$ git clone https://github.com/<ユーザー名>/sector_delta.git
+$ git clone https://github.com/SeiyaFukushima/sector_delta.git
 $ cd ~/ros2_ws
 $ colcon build --packages-select sector_delta
 $ source install/setup.bash
