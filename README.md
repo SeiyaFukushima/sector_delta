@@ -70,7 +70,7 @@ $ ros2 service call /reset std_srvs/srv/Empty
 | 種類 | 名前 | 型 | 説明 |
 |---|---|---|---|
 | サブスクライブ | `/sector` | `std_msgs/msg/UInt8` | 通過し終えたセクターの番号 |
-| パブリッシュ | `/delta` | `std_msgs/msg/Float64` | 今周の経過時間から、そこまでのセクターのベストの合計を引いた値(秒)。正なら遅れています |
+| パブリッシュ | `/delta` | `std_msgs/msg/Float64` | 今周の経過時間から、そこまでのセクターのベストの合計を引いた値(秒)。+なら遅れています |
 | パブリッシュ | `/theoretical_best` | `std_msgs/msg/Float64` | 全セクターのベストが揃ったときの合計(秒) |
 | サービス | `/reset` | `std_srvs/srv/Empty` | 記録したベストを消去する |
 
@@ -106,5 +106,4 @@ $ bash ~/ros2_ws/src/sector_delta/test/test.bash
 ## ライセンス・謝辞
 
 - このソフトウェアパッケージは、MIT ライセンスの下、再頒布および使用が許可されます。
-- テストの構成(`test.bash` と GitHub Actions のワークフロー)は、ロボットシステム学の講義資料(CC BY-SA 4.0、鈴木 太郎、原著: 上田 隆一)を参考にしています。
 - © 2026 Seiya Fukushima
