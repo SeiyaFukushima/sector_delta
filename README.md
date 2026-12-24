@@ -1,6 +1,6 @@
 # sector_delta
 
-![test](https://github.com/<ユーザー名>/sector_delta/actions/workflows/test.yml/badge.svg)
+![test](https://github.com/SeiyaFukushima/sector_delta/actions/workflows/test.yml/badge.svg)
 
 PCで動くレーシングシミュレータなどのセクター通過を受け取り、「今周がセクターごとのベストタイムの合計(理論的なベストタイム)に対して何秒遅れているか」をリアルタイムで配信する ROS 2 パッケージです。ゲームやデバイスがなくても、トピックを送るだけで動かせます。
 
@@ -106,4 +106,5 @@ $ bash ~/ros2_ws/src/sector_delta/test/test.bash
 ## ライセンス・謝辞
 
 - このソフトウェアパッケージは、MIT ライセンスの下、再頒布および使用が許可されます。
+- テストの構成(`test.bash` と GitHub Actions のワークフロー)は、ロボットシステム学の講義資料(CC BY-SA 4.0、鈴木 太郎、原著: 上田 隆一)を参考にしています。
 - © 2026 Seiya Fukushima
